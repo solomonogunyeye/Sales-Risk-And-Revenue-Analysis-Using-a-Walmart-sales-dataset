@@ -81,7 +81,7 @@ GROUP BY city, category
 ![Walmart Dashboard](images/Walmart%20Dataset%20Analysis%20Dashboard.png)
 
 # Key Findings
-1. Electronics category is high-revenue but high-volatility; requires dynamic inventory strategies.
+1. Electronic accessories is a lower-revenue category at approximately $78K, below the two leading categories (Home and Lifestyle and Fashion accessories at approximately $492K each). It shows relatively high revenue volatility, likely due to price disparity between products.
 2. Groceries are steady and predictable; ideal for optimizing stock levels to reduce waste.
 3. Credit cards dominate high-value transactions; targeted promotions could increase digital wallet adoption.
 4. Cash users represent the highest-value segment at $142.77 avg transaction — without loyalty tracking, this segment is entirely invisible to CRM and retention systems.
